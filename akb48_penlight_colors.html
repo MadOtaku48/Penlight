@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKB48 Penlight Colors</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 10px;
+            color: #fff;
+        }
+        h1 {
+            text-align: center;
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+            background: linear-gradient(45deg, #ff6b9d, #c44569);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .container { max-width: 100%; margin: 0 auto; }
+        .members-grid {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 8px;
+        }
+        .member-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 8px;
+            text-align: center;
+        }
+        .member-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        .member-name {
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #fff;
+            line-height: 1.2;
+        }
+        .member-name-kr {
+            font-size: 0.65rem;
+            color: #aaa;
+            margin-bottom: 5px;
+        }
+        .penlight-container {
+            display: flex;
+            gap: 4px;
+            justify-content: center;
+            margin-bottom: 4px;
+        }
+        .penlight {
+            width: 16px;
+            height: 45px;
+            border-radius: 8px 8px 4px 4px;
+            box-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+        }
+        .color-text {
+            font-size: 0.6rem;
+            color: #888;
+        }
+        .color-blue { background: linear-gradient(180deg, #4a90d9, #2c5aa0); color: #4a90d9; }
+        .color-white { background: linear-gradient(180deg, #fff, #ddd); color: #fff; }
+        .color-red { background: linear-gradient(180deg, #ff4757, #c0392b); color: #ff4757; }
+        .color-pink { background: linear-gradient(180deg, #ff9ff3, #f368e0); color: #ff9ff3; }
+        .color-yellow { background: linear-gradient(180deg, #ffd32a, #f9ca24); color: #ffd32a; }
+        .color-green { background: linear-gradient(180deg, #26de81, #20bf6b); color: #26de81; }
+        .color-orange { background: linear-gradient(180deg, #ff9f43, #ee5a24); color: #ff9f43; }
+        .color-purple { background: linear-gradient(180deg, #a55eea, #8854d0); color: #a55eea; }
+        .color-skyblue { background: linear-gradient(180deg, #74b9ff, #0984e3); color: #74b9ff; }
+        .color-hotpink { background: linear-gradient(180deg, #fd79a8, #e84393); color: #fd79a8; }
+        .color-lightpink { background: linear-gradient(180deg, #ffb8d0, #fab1c6); color: #ffb8d0; }
+        .color-yellowgreen { background: linear-gradient(180deg, #a8e063, #7cb342); color: #a8e063; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AKB48 Penlight Colors (46 Members)</h1>
+        <div class="members-grid">
+            <div class="member-card">
+                <div class="member-name">岩立 沙穂</div>
+                <div class="member-name-kr">이와타테 사호</div>
+                <div class="penlight-container">
+                    <div class="penlight color-blue"></div>
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-red"></div>
+                </div>
+                <div class="color-text">青×白×赤</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">福岡 聖菜</div>
+                <div class="member-name-kr">후쿠오카 세이나</div>
+                <div class="penlight-container">
+                    <div class="penlight color-blue"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">青×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">向井地 美音</div>
+                <div class="member-name-kr">무카이치 미온</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-pink"></div>
+                </div>
+                <div class="color-text">赤×ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">小栗 有以</div>
+                <div class="member-name-kr">오구리 유이</div>
+                <div class="penlight-container">
+                    <div class="penlight color-yellow"></div>
+                    <div class="penlight color-pink"></div>
+                </div>
+                <div class="color-text">黄×ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">倉野尾 成美</div>
+                <div class="member-name-kr">쿠라노오 나루미</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-green"></div>
+                </div>
+                <div class="color-text">赤×緑</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">坂川 陽香</div>
+                <div class="member-name-kr">사카가와 히유카</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-orange"></div>
+                </div>
+                <div class="color-text">赤×オレンジ</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">下尾 みう</div>
+                <div class="member-name-kr">시타오 미우</div>
+                <div class="penlight-container">
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-purple"></div>
+                </div>
+                <div class="color-text">白×紫</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">髙橋 彩音</div>
+                <div class="member-name-kr">타카하시 아야네</div>
+                <div class="penlight-container">
+                    <div class="penlight color-skyblue"></div>
+                    <div class="penlight color-red"></div>
+                </div>
+                <div class="color-text">水色×赤</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">徳永 羚海</div>
+                <div class="member-name-kr">토쿠나가 레미</div>
+                <div class="penlight-container">
+                    <div class="penlight color-pink"></div>
+                    <div class="penlight color-blue"></div>
+                </div>
+                <div class="color-text">ピンク×青</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">永野 芹佳</div>
+                <div class="member-name-kr">나가노 세리카</div>
+                <div class="penlight-container">
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">白×白×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">橋本 陽菜</div>
+                <div class="member-name-kr">하시모토 하루나</div>
+                <div class="penlight-container">
+                    <div class="penlight color-pink"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">ピンク×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">千葉 恵里</div>
+                <div class="member-name-kr">치바 에리이</div>
+                <div class="penlight-container">
+                    <div class="penlight color-yellow"></div>
+                    <div class="penlight color-blue"></div>
+                </div>
+                <div class="color-text">黄×青</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">鈴木 くるみ</div>
+                <div class="member-name-kr">스즈키 쿠루미</div>
+                <div class="penlight-container">
+                    <div class="penlight color-purple"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">紫×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">田口 愛佳</div>
+                <div class="member-name-kr">타구치 마나카</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-red"></div>
+                </div>
+                <div class="color-text">赤×赤</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">長友 彩海</div>
+                <div class="member-name-kr">나가토모 아야미</div>
+                <div class="penlight-container">
+                    <div class="penlight color-yellow"></div>
+                    <div class="penlight color-skyblue"></div>
+                </div>
+                <div class="color-text">黄×水色</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">武藤 小麟</div>
+                <div class="member-name-kr">무토 오린</div>
+                <div class="penlight-container">
+                    <div class="penlight color-skyblue"></div>
+                    <div class="penlight color-hotpink"></div>
+                </div>
+                <div class="color-text">水色×濃ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">山内 瑞葵</div>
+                <div class="member-name-kr">야마우치 미즈키</div>
+                <div class="penlight-container">
+                    <div class="penlight color-pink"></div>
+                    <div class="penlight color-yellow"></div>
+                </div>
+                <div class="color-text">ピンク×黄</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">大盛 真歩</div>
+                <div class="member-name-kr">오모리 마호</div>
+                <div class="penlight-container">
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-lightpink"></div>
+                </div>
+                <div class="color-text">白×薄ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">太田 有紀</div>
+                <div class="member-name-kr">오오타 유키</div>
+                <div class="penlight-container">
+                    <div class="penlight color-skyblue"></div>
+                    <div class="penlight color-purple"></div>
+                </div>
+                <div class="color-text">水色×紫</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">佐藤 綺星</div>
+                <div class="member-name-kr">사토 아이리</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">赤×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">橋本 恵理子</div>
+                <div class="member-name-kr">하시모토 에리코</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-yellow"></div>
+                </div>
+                <div class="color-text">赤×黄</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">畠山 希美</div>
+                <div class="member-name-kr">하타케야마 노조미</div>
+                <div class="penlight-container">
+                    <div class="penlight color-purple"></div>
+                    <div class="penlight color-blue"></div>
+                </div>
+                <div class="color-text">紫×青</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">平田 侑希</div>
+                <div class="member-name-kr">히라타 유키</div>
+                <div class="penlight-container">
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-purple"></div>
+                </div>
+                <div class="color-text">白×紫</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">布袋 百椛</div>
+                <div class="member-name-kr">호테이 모카</div>
+                <div class="penlight-container">
+                    <div class="penlight color-pink"></div>
+                    <div class="penlight color-red"></div>
+                </div>
+                <div class="color-text">ピンク×赤</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">正鋳 真優</div>
+                <div class="member-name-kr">마사이 마유</div>
+                <div class="penlight-container">
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">白×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">水島 美結</div>
+                <div class="member-name-kr">미즈시마 미유</div>
+                <div class="penlight-container">
+                    <div class="penlight color-skyblue"></div>
+                    <div class="penlight color-pink"></div>
+                </div>
+                <div class="color-text">水色×ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">山﨑 空</div>
+                <div class="member-name-kr">야마자키 소라</div>
+                <div class="penlight-container">
+                    <div class="penlight color-purple"></div>
+                    <div class="penlight color-pink"></div>
+                </div>
+                <div class="color-text">紫×ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">秋山 由奈</div>
+                <div class="member-name-kr">아키야마 유나</div>
+                <div class="penlight-container">
+                    <div class="penlight color-skyblue"></div>
+                    <div class="penlight color-skyblue"></div>
+                </div>
+                <div class="color-text">水色×水色</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">新井 彩永</div>
+                <div class="member-name-kr">아라이 사에</div>
+                <div class="penlight-container">
+                    <div class="penlight color-yellow"></div>
+                    <div class="penlight color-yellow"></div>
+                </div>
+                <div class="color-text">黄×黄</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">工藤 華純</div>
+                <div class="member-name-kr">쿠도 카스미</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-green"></div>
+                </div>
+                <div class="color-text">赤×緑</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">久保 姫菜乃</div>
+                <div class="member-name-kr">쿠보 히나노</div>
+                <div class="penlight-container">
+                    <div class="penlight color-hotpink"></div>
+                    <div class="penlight color-lightpink"></div>
+                </div>
+                <div class="color-text">濃ピンク×薄ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">迫 由芽実</div>
+                <div class="member-name-kr">사코 유메미</div>
+                <div class="penlight-container">
+                    <div class="penlight color-white"></div>
+                    <div class="penlight color-skyblue"></div>
+                </div>
+                <div class="color-text">白×水色</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">成田 香姫奈</div>
+                <div class="member-name-kr">나리타 코히나</div>
+                <div class="penlight-container">
+                    <div class="penlight color-purple"></div>
+                    <div class="penlight color-yellow"></div>
+                </div>
+                <div class="color-text">紫×黄</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">八木 愛月</div>
+                <div class="member-name-kr">야기 아즈키</div>
+                <div class="penlight-container">
+                    <div class="penlight color-pink"></div>
+                    <div class="penlight color-yellow"></div>
+                </div>
+                <div class="color-text">ピンク×黄</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">山口 結愛</div>
+                <div class="member-name-kr">야마구치 유아</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-orange"></div>
+                </div>
+                <div class="color-text">赤×オレンジ</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">伊藤 百花</div>
+                <div class="member-name-kr">이토 모모카</div>
+                <div class="penlight-container">
+                    <div class="penlight color-lightpink"></div>
+                    <div class="penlight color-lightpink"></div>
+                </div>
+                <div class="color-text">薄ピンク×薄ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">奥本 カイリ</div>
+                <div class="member-name-kr">오쿠모토 카이리</div>
+                <div class="penlight-container">
+                    <div class="penlight color-skyblue"></div>
+                    <div class="penlight color-blue"></div>
+                </div>
+                <div class="color-text">水色×青</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">川村 結衣</div>
+                <div class="member-name-kr">카와무라 유이</div>
+                <div class="penlight-container">
+                    <div class="penlight color-red"></div>
+                    <div class="penlight color-purple"></div>
+                </div>
+                <div class="color-text">赤×紫</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">白鳥 沙怜</div>
+                <div class="member-name-kr">시라토리 사레</div>
+                <div class="penlight-container">
+                    <div class="penlight color-hotpink"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">濃ピンク×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">花田 藍衣</div>
+                <div class="member-name-kr">하나다 메이</div>
+                <div class="penlight-container">
+                    <div class="penlight color-yellow"></div>
+                    <div class="penlight color-white"></div>
+                </div>
+                <div class="color-text">黄×白</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">大賀 彩姫</div>
+                <div class="member-name-kr">오가 사키</div>
+                <div class="penlight-container">
+                    <div class="penlight color-blue"></div>
+                    <div class="penlight color-yellowgreen"></div>
+                </div>
+                <div class="color-text">青×黄緑</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">近藤 沙樹</div>
+                <div class="member-name-kr">콘도 사키</div>
+                <div class="penlight-container">
+                    <div class="penlight color-orange"></div>
+                    <div class="penlight color-green"></div>
+                </div>
+                <div class="color-text">オレンジ×緑</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">丸山 ひなた</div>
+                <div class="member-name-kr">마루야마 히나타</div>
+                <div class="penlight-container">
+                    <div class="penlight color-hotpink"></div>
+                    <div class="penlight color-blue"></div>
+                </div>
+                <div class="color-text">濃ピンク×青</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">行天 優莉奈</div>
+                <div class="member-name-kr">교텐 유리나</div>
+                <div class="penlight-container">
+                    <div class="penlight color-pink"></div>
+                    <div class="penlight color-pink"></div>
+                </div>
+                <div class="color-text">ピンク×ピンク</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">黒須 遥香</div>
+                <div class="member-name-kr">쿠로스 하루카</div>
+                <div class="penlight-container">
+                    <div class="penlight color-yellow"></div>
+                </div>
+                <div class="color-text">黄</div>
+            </div>
+            <div class="member-card">
+                <div class="member-name">山根 涼羽</div>
+                <div class="member-name-kr">야마네 스즈하</div>
+                <div class="penlight-container">
+                    <div class="penlight color-pink"></div>
+                    <div class="penlight color-green"></div>
+                </div>
+                <div class="color-text">ピンク×緑</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
